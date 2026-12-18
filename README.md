@@ -5,12 +5,18 @@
 **Clearfit is an AI resume analyzer and voice mock interviewer that helps you turn a job description into a clear, confident next move.** See how your resume matches the role, get practical ATS insights, sharpen your achievement bullets, and rehearse with structured STAR feedback.
 
 <p align="center">
-  <a href="https://YOUR-VERCEL-URL.vercel.app"><strong>↗ Open the live demo</strong></a>
+  <a href="https://clearfit-resume-analyzer.vercel.app"><strong>↗ Open the live demo</strong></a>
   &nbsp;·&nbsp;
   <a href="https://www.loom.com/"><strong>Watch the 2-minute product tour</strong></a>
 </p>
 
-> **Live app:** `https://YOUR-VERCEL-URL.vercel.app` — replace this placeholder after the first Vercel deployment.
+<p align="center">
+  <a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fanushkaaa26%2Fclearfit-resume-analyzer"><img src="https://vercel.com/button" alt="Deploy with Vercel"></a>
+  &nbsp;
+  <a href="https://github.com/anushkaaa26/clearfit-resume-analyzer"><strong>View on GitHub ↗</strong></a>
+</p>
+
+> **Live app:** [clearfit-resume-analyzer.vercel.app](https://clearfit-resume-analyzer.vercel.app)
 > **Product tour:** Add the Loom recording URL when it’s ready.
 
 <p align="center">
@@ -91,7 +97,7 @@ Open [http://localhost:3000](http://localhost:3000). **Try Interactive Demo (No 
 
 ## Vercel deployment
 
-1. Push this project to a Git provider and import it in Vercel (Next.js is detected automatically).
+1. [Open the live app](https://clearfit-resume-analyzer.vercel.app), or use the **Deploy with Vercel** button above to create your own instance from the [public GitHub repository](https://github.com/anushkaaa26/clearfit-resume-analyzer).
 2. In Vercel project settings, add `JWT_SECRET` and `DATABASE_URL`. Add `OPENAI_API_KEY` to enable AI-backed results; the demo and fallback continue to work without it.
 3. Use a Supabase pooled Postgres connection string with SSL enabled. No manual schema migration is required.
 4. Deploy. Vercel runs the standard `next build` command; PDF parsing is kept as a Node server external package.
